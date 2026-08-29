@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Royal Style Men's Wear — premium fashion, everyday essentials and occasion wear.">
+<title>Royal Style | Men's Wear</title>
+<style>
+:root{--bg:#0b0b0c;--card:#151516;--gold:#d7a84b;--gold2:#f0c86b;--text:#f6f3ed;--muted:#aaa7a0;--light:#f4f1eb}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,-apple-system,Segoe UI,sans-serif;background:var(--bg);color:var(--text);line-height:1.6}
+a{text-decoration:none;color:inherit}
+.container{width:min(1120px,92%);margin:auto}
+header{position:fixed;top:0;left:0;right:0;z-index:20;background:rgba(11,11,12,.82);backdrop-filter:blur(14px);border-bottom:1px solid #252526}
+.nav{height:76px;display:flex;align-items:center;justify-content:space-between}
+.logo{font-family:Georgia,serif;font-size:25px;letter-spacing:.08em}
+.logo span{color:var(--gold)}
+nav{display:flex;gap:27px;color:#d8d5ce;font-size:14px}
+nav a:hover{color:var(--gold2)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:13px 21px;border-radius:5px;font-weight:700;font-size:14px;border:1px solid var(--gold);transition:.25s}
+.btn.gold{background:var(--gold);color:#111}
+.btn.gold:hover{background:var(--gold2);transform:translateY(-2px)}
+.btn.outline:hover{background:var(--gold);color:#111}
+.menu{display:none;font-size:25px;cursor:pointer}
+.hero{min-height:760px;padding-top:76px;display:flex;align-items:center;background:
+linear-gradient(90deg,rgba(5,5,6,.98) 0%,rgba(5,5,6,.8) 42%,rgba(5,5,6,.25) 100%),
+url('https://images.unsplash.com/photo-1617127365659-c47fa864d8bc?auto=format&fit=crop&w=1800&q=85') center/cover}
+.hero-content{max-width:650px}
+.kicker{color:var(--gold2);text-transform:uppercase;letter-spacing:.25em;font-size:13px;font-weight:700;margin-bottom:18px}
+h1{font:700 clamp(48px,7vw,84px)/.98 Georgia,serif;margin-bottom:24px}
+h1 span{color:var(--gold)}
+.hero p{color:#d0cdc7;max-width:550px;font-size:18px;margin-bottom:32px}
+.actions{display:flex;gap:12px;flex-wrap:wrap}
+.features{background:var(--light);color:#151515}
+.features-grid{display:grid;grid-template-columns:repeat(4,1fr);padding:28px 0}
+.feature{padding:8px 25px;border-right:1px solid #d5d0c6}
+.feature:last-child{border:0}
+.feature b{display:block;margin-bottom:3px}
+.feature small{color:#666}
+section{padding:95px 0}
+.section-head{text-align:center;margin-bottom:48px}
+.section-head .kicker{margin-bottom:8px}
+h2{font:700 clamp(34px,4vw,50px)/1.1 Georgia,serif}
+.muted{color:var(--muted);max-width:620px;margin:12px auto}
+.about{background:#111113}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}
+.about-img{height:510px;border-radius:10px;background:url('https://images.unsplash.com/photo-1551488831-00ddcb6c6bd3?auto=format&fit=crop&w=1000&q=85') center/cover}
+.about-copy h2{text-align:left;margin-bottom:18px}
+.about-copy p{color:#b9b6af;margin-bottom:25px}
+.stats{display:flex;gap:35px;border-top:1px solid #29292b;padding-top:25px}
+.stats strong{font-size:28px;color:var(--gold2);display:block}
+.stats span{font-size:12px;color:#999}
+.products{background:var(--light);color:#141414}
+.products .muted{color:#68645d}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.product{background:white;border-radius:10px;overflow:hidden;box-shadow:0 10px 30px #00000010;transition:.25s}
+.product:hover{transform:translateY(-6px)}
+.product-img{height:310px;background-size:cover;background-position:center}
+.p1{background-image:url('https://images.unsplash.com/photo-1596755389378-c31d21fd1273?auto=format&fit=crop&w=800&q=80')}
+.p2{background-image:url('https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=800&q=80')}
+.p3{background-image:url('https://images.unsplash.com/photo-1542272604-787c3835535d?auto=format&fit=crop&w=800&q=80')}
+.p4{background-image:url('https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=crop&w=800&q=80')}
+.p5{background-image:url('https://images.unsplash.com/photo-1598808503746-f34c53b9323e?auto=format&fit=crop&w=800&q=80')}
+.p6{background-image:url('https://images.unsplash.com/photo-1525507119028-ed4c629a60a3?auto=format&fit=crop&w=800&q=80')}
+.product-info{padding:20px}
+.product-info h3{font:700 22px Georgia,serif}
+.price{color:#9a6c16;font-weight:800;margin-top:6px}
+.gallery{background:#0b0b0c}
+.gallery-grid{display:grid;grid-template-columns:2fr 1fr 1fr;grid-auto-rows:210px;gap:12px}
+.g{background-size:cover;background-position:center;border-radius:8px}
+.g1{grid-row:span 2;background-image:url('https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=1000&q=85')}
+.g2{background-image:url('https://images.unsplash.com/photo-1445205170230-053b83016050?auto=format&fit=crop&w=800&q=85')}
+.g3{background-image:url('https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=800&q=85')}
+.g4{background-image:url('https://images.unsplash.com/photo-1551488831-00ddcb6c6bd3?auto=format&fit=crop&w=800&q=85')}
+.g5{background-image:url('https://images.unsplash.com/photo-1490114538077-0a7f8cb49891?auto=format&fit=crop&w=800&q=85')}
+.reviews{background:#151516}
+.review{background:#1d1d1f;padding:30px;border:1px solid #29292b;border-radius:10px}
+.stars{color:var(--gold2);letter-spacing:3px;margin-bottom:10px}
+.review p{color:#c4c1bb;margin-bottom:16px}
+.contact{background:var(--light);color:#151515}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:55px}
+.contact h2{text-align:left;margin-bottom:18px}
+.contact-info{display:grid;gap:18px;margin-top:28px}
+.contact-item b{display:block}
+.contact-item span{color:#666}
+form{background:#fff;padding:28px;border-radius:10px;box-shadow:0 10px 35px #0000000d}
+input,textarea{width:100%;padding:14px;margin-bottom:13px;border:1px solid #ddd;border-radius:5px;font:inherit}
+textarea{min-height:130px;resize:vertical}
+footer{padding:45px 0 20px;background:#080809;color:#999}
+.footer-top{display:flex;justify-content:space-between;gap:30px;padding-bottom:35px}
+.footer-brand{font:25px Georgia,serif;color:#fff}
+.footer-brand span{color:var(--gold)}
+.footer-links{display:flex;gap:20px}
+.copyright{border-top:1px solid #222;padding-top:18px;font-size:12px;text-align:center}
+.whatsapp{position:fixed;right:22px;bottom:22px;width:57px;height:57px;border-radius:50%;background:#25d366;color:#fff;display:grid;place-items:center;font-size:25px;z-index:30;box-shadow:0 8px 25px #0005}
+@media(max-width:800px){
+ nav{display:none;position:absolute;top:76px;left:0;right:0;background:#101011;padding:20px;flex-direction:column}
+ nav.open{display:flex}.menu{display:block}.nav .btn{display:none}
+ .hero{min-height:680px}.features-grid{grid-template-columns:1fr 1fr}.feature:nth-child(2){border-right:0}.feature:nth-child(-n+2){border-bottom:1px solid #d5d0c6;padding-bottom:18px}.feature:nth-child(n+3){padding-top:18px}
+ .about-grid,.contact-grid{grid-template-columns:1fr}.about-img{height:360px}.grid{grid-template-columns:1fr 1fr}.product-img{height:260px}
+}
+@media(max-width:520px){
+ section{padding:70px 0}.features-grid,.grid{grid-template-columns:1fr}.feature{border:0!important;border-bottom:1px solid #d5d0c6!important;padding:15px 5px!important}.feature:last-child{border:0!important}
+ .gallery-grid{grid-template-columns:1fr 1fr;grid-auto-rows:170px}.g1{grid-row:span 2}.g5{display:none}
+ .footer-top{flex-direction:column}.footer-links{flex-wrap:wrap}.hero p{font-size:16px}
+}
+</style>
+</head>
+<body>
+<header>
+<div class="container nav">
+<a href="#" class="logo">ROYAL <span>STYLE</span></a>
+<nav id="nav"><a href="#home">Home</a><a href="#about">About</a><a href="#collection">Collection</a><a href="#gallery">Gallery</a><a href="#reviews">Reviews</a><a href="#contact">Contact</a></nav>
+<a class="btn gold" href="https://wa.me/919876543210?text=Hi%20Royal%20Style%2C%20I%27d%20like%20to%20know%20more." target="_blank">WhatsApp</a>
+<div class="menu" onclick="document.getElementById('nav').classList.toggle('open')">☰</div>
+</div>
+</header>
+
+<main>
+<section class="hero" id="home">
+<div class="container hero-content">
+<div class="kicker">Style that defines you</div>
+<h1>Dress <span>better.</span><br>Feel confident.</h1>
+<p>Premium men's fashion for everyday style and special occasions. Discover quality clothing, modern fits and prices that make sense.</p>
+<div class="actions"><a class="btn gold" href="#collection">Explore Collection</a><a class="btn outline" href="tel:+919876543210">Call Now</a></div>
+</div>
+</section>
+
+<div class="features"><div class="container features-grid">
+<div class="feature"><b>Premium Quality</b><small>Carefully selected fabrics</small></div>
+<div class="feature"><b>Fair Prices</b><small>Style for every budget</small></div>
+<div class="feature"><b>Latest Styles</b><small>Fresh collections regularly</small></div>
+<div class="feature"><b>Personal Service</b><small>We're here to help</small></div>
+</div></div>
+
+<section class="about" id="about"><div class="container about-grid">
+<div class="about-img"></div>
+<div class="about-copy"><div class="kicker">About us</div><h2>Made for the way you live.</h2><p>Royal Style Men's Wear brings together timeless essentials and modern fashion under one roof. From casual outfits to occasion wear, our team helps you find something that feels right.</p><a class="btn gold" href="#contact">Visit Our Store</a>
+<div class="stats"><div><strong>5+</strong><span>Years Experience</span></div><div><strong>1K+</strong><span>Happy Customers</span></div><div><strong>50+</strong><span>Styles</span></div></div></div>
+</div></section>
+
+<section class="products" id="collection"><div class="container">
+<div class="section-head"><div class="kicker">Our collection</div><h2>Popular picks</h2><p class="muted">A few customer favourites. Visit the store for the complete collection and current availability.</p></div>
+<div class="grid">
+<article class="product"><div class="product-img p1"></div><div class="product-info"><h3>Casual Shirts</h3><div class="price">From ₹699</div></div></article>
+<article class="product"><div class="product-img p2"></div><div class="product-info"><h3>Premium T-Shirts</h3><div class="price">From ₹499</div></div></article>
+<article class="product"><div class="product-img p3"></div><div class="product-info"><h3>Denim Jeans</h3><div class="price">From ₹899</div></div></article>
+<article class="product"><div class="product-img p4"></div><div class="product-info"><h3>Blazers</h3><div class="price">From ₹1,499</div></div></article>
+<article class="product"><div class="product-img p5"></div><div class="product-info"><h3>Kurtas</h3><div class="price">From ₹999</div></div></article>
+<article class="product"><div class="product-img p6"></div><div class="product-info"><h3>Accessories</h3><div class="price">From ₹299</div></div></article>
+</div></div></section>
+
+<section class="gallery" id="gallery"><div class="container">
+<div class="section-head"><div class="kicker">Inside Royal Style</div><h2>Our store</h2><p class="muted">A glimpse of the Royal Style experience.</p></div>
+<div class="gallery-grid"><div class="g g1"></div><div class="g g2"></div><div class="g g3"></div><div class="g g4"></div><div class="g g5"></div></div>
+</div></section>
+
+<section class="reviews" id="reviews"><div class="container">
+<div class="section-head"><div class="kicker">Customer love</div><h2>What people say</h2></div>
+<div class="grid">
+<div class="review"><div class="stars">★★★★★</div><p>“Great collection and very helpful staff. Found exactly what I was looking for.”</p><b>— Rohit S.</b></div>
+<div class="review"><div class="stars">★★★★★</div><p>“Good quality at reasonable prices. The store has something for every occasion.”</p><b>— Aditya P.</b></div>
+<div class="review"><div class="stars">★★★★★</div><p>“The staff helped me choose an outfit quickly. Will definitely visit again.”</p><b>— Sameer K.</b></div>
+</div></div></section>
+
+<section class="contact" id="contact"><div class="container contact-grid">
+<div><div class="kicker">Visit us</div><h2>Let's find your next look.</h2><p>Come by the store, browse the latest collection and let us help you put together an outfit.</p>
+<div class="contact-info"><div class="contact-item"><b>📍 Address</b><span>Shop No. 12, New Market, Vasai West, Maharashtra 401202</span></div><div class="contact-item"><b>🕒 Opening Hours</b><span>Every day · 10:00 AM – 9:30 PM</span></div><div class="contact-item"><b>📞 Phone</b><span>+91 98765 43210</span></div></div>
+<br><a class="btn gold" href="https://maps.google.com/?q=Vasai+West+Maharashtra" target="_blank">Open in Google Maps</a>
+</div>
+<form onsubmit="sendMessage(event)">
+<h3 style="font:700 28px Georgia,serif;margin-bottom:18px">Send us a message</h3>
+<input id="name" placeholder="Your name" required>
+<input id="phone" placeholder="Phone number" required>
+<textarea id="message" placeholder="What are you looking for?" required></textarea>
+<button class="btn gold" style="width:100%;cursor:pointer" type="submit">Send on WhatsApp</button>
+</form>
+</div></section>
+</main>
+
+<footer><div class="container"><div class="footer-top"><div><div class="footer-brand">ROYAL <span>STYLE</span></div><p style="margin-top:8px">Men's fashion. Made simple.</p></div><div class="footer-links"><a href="#home">Home</a><a href="#collection">Collection</a><a href="#contact">Contact</a></div></div><div class="copyright">© 2026 Royal Style Men's Wear · Demo website</div></div></footer>
+<a class="whatsapp" href="https://wa.me/919876543210" target="_blank" aria-label="WhatsApp">◔</a>
+<script>
+function sendMessage(e){
+ e.preventDefault();
+ const n=document.getElementById('name').value,p=document.getElementById('phone').value,m=document.getElementById('message').value;
+ const text=`Hi Royal Style!%0AName: ${encodeURIComponent(n)}%0APhone: ${encodeURIComponent(p)}%0AMessage: ${encodeURIComponent(m)}`;
+ window.open('https://wa.me/919876543210?text='+text,'_blank');
+}
+</script>
+</body>
+</html>
